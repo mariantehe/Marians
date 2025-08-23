@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Dancing+Script&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header-index{
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(255, 211, 235, 0.7)), url(../assets/flow.jpg); 
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #FFD5C5;
+}
+nav{
+    position: relative;
+    width: 100rem;
+    height: 4rem;
+    background: #fF0F80;
+    border-radius: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    margin-left: 3rem;
+    margin-right: 1rem;
+}
+
+nav a {
+    position: relative;
+    display: inline-block;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    padding: 0 1.46rem;
+    z-index: 1;
+    font-family: 'Abril fatface', sans-serif;
+}
+nav span {
+    position: absolute;
+    top: 0;
+    left: 33rem;
+    width: 95px;
+    height: 100%;
+    background: linear-gradient(45deg, #fFE3F4, #ffa0c9);
+    border-radius: 14rem;
+    transition: .5s;
+}
+
+nav a:nth-child(1):hover~span{
+    left:33rem; 
+}
+nav a:nth-child(2):hover~span{
+    left:39.5rem; 
+}
+nav a:nth-child(3):hover~span{
+    left:46.5rem;
+    width: 6.25rem; 
+}
+nav a:nth-child(4):hover~span{
+    left:53.4rem;
+    width: 6.25rem; 
+}
+nav a:nth-child(5):hover~span{
+    left:60rem; 
+    width: 6.56rem;
+}
