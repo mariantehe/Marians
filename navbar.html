@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar - CV Web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Roboto&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    nav {
+      max-width: 90%;
+      height: 4rem;
+      background: linear-gradient(45deg, #ff2a6d, #ffa0c9);
+      border-radius: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin: 1rem auto;
+      padding: 0 1rem;
+      gap: 1rem;
+    }
+
+    .navbar-logo {
+      flex-shrink: 0;
+      max-width: 25%;
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-logo a {
+      font-family: 'Abril Fatface', sans-serif;
+      font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+      color: #fff;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+    }
+
+    .icon-logo {
+      font-size: clamp(1.4rem, 3vw, 1.8rem);
+      color: #ffffff;
+      margin-right: 0.5rem;
+    }
+
+    .navbar-links {
+      position: relative;
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+    }
+
+    .navbar-links a {
+      font-family: 'Roboto', sans-serif;
+      font-size: 1.2rem;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .navbar-links a.active {
+      background: linear-gradient(45deg, #ffe3f4, #ffa0c9);
+      border-radius: 2rem;
+    }
+
+    .hover-effect {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 100%;
+      background: linear-gradient(45deg, #ffe3f4, #ffa0c9);
+      border-radius: 2rem;
+      transition: all 0.5s ease;
+      z-index: 0;
+    }
+
+    .navbar-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+    }
+
+    .icon-hamburger {
+      font-size: 1.5rem;
+    }
+
+    .icon-search {
+      font-size: 1.2rem;
+      color: #fff;
+      vertical-align: middle;
+    }
+    .btn-outline-success{
+        color: #fff;
+        background-color: #ffa0c9;
+        border: #ff2a6d;
+    }
+        .btn-outline-success:hover{
+        color: #fff;
+        background-color: #ff006f;
+        border: #ff2a6d;
+    }
+    @media (max-width: 768px) {
+      .navbar-logo a {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+      }
+      .icon-logo {
+        font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+        margin-right: 0.3rem;
+      }
+      .navbar-links {
+        display: none;
+      }
+      .navbar-links.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 4.5rem;
+        left: 0;
+        background: #ff0f80;
+        width: 100%;
+        border-radius: 0 0 1rem 1rem;
+      }
+      .navbar-toggle {
+        display: block;
+      }
+      .hover-effect {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .navbar-logo a {
+        font-size: clamp(0.9rem, 1.8vw, 1rem);
+      }
+      .icon-logo {
+        font-size: clamp(1rem, 2vw, 1.2rem);
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="navbar-logo">
+      <a href="index.html"><i class="bi bi-flower1 icon-logo" aria-hidden="true"></i> Marian</a>
+    </div>
+    <button class="navbar-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="bi bi-list icon-hamburger" aria-hidden="true"></i>
+    </button>
+    <div class="navbar-links">
+      <a href="./index.html">Home</a>
+      <a href="./aboutme.html">About Me</a>
+      <a href="./services.html">Services</a>
+      <a href="./blog.html">Blog</a>
+      <a href="./contact.html">Contact</a>
+      <span class="hover-effect"></span>
+    </div>
+    <div class="navbar-search">
+      <form class="d-flex" role="search">
+        <label for="search" class="visually-hidden">Search</label>
+        <i class="bi bi-search-heart icon-search me-2" aria-hidden="true"></i>
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" id="search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </nav>
+</body>
+</html>
